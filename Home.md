@@ -11,3 +11,19 @@ The workshop consists of hands-on parts. Each participant will work on a smart c
 - Versioning tool [Git](https://git-scm.com/)
 - Texteditor with syntax highlighting (e.g. [Atom](https://atom.io/))
 
+# Steps for Setup
+Some software needs to be installed via download. These are: 
+- node.js
+- Browser
+- Metamask
+- Git
+- Texteditor
+- node.js
+
+After that, the remaining installation is via `npm`.
+1. Install ganache-cli: `npm install -g ganache-cli`
+2. Install truffle: `npm install -g truffle`
+3. Clone the git repository: `git clone https://github.com/MaibornWolff/ethdemocracy.git`
+4. Change into the project's directory: `cd ethdemocracy`
+5. Install dependencies: `npm install`
+
